@@ -1,0 +1,8 @@
+1. [[Return Permutations of Strings- Backtracking]]
+2. [[Return all Permutations]]
+3. [[Largest Number in K swaps]]
+4. [[N digit number with Digits in increasing order]]
+5. [[Rat in Maze]]
+6. [[Palindrome Partitioning I]]
+7. [[Word Break 2]]
+8. [[Word Break 1]]

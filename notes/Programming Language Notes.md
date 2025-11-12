@@ -1,0 +1,5 @@
+1) [[C_notes]]
+2) [[C++notes]]
+3) [[Python]]
+4) [[File Management in C]]
+5) [[Pointers]]

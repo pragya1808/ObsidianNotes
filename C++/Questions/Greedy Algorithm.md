@@ -1,0 +1,7 @@
+1. [[Optimal File Merge]]
+2. [[Interval Scheduling]]
+3. [[Maximum Average Pass Ratio]]
+4. [[Job Scheduling]]
+5. [[Fractional Knapsack]]
+6. [[Unbounded Fractional Knapsack]]
+7. [[Best time to buy and sell Stock]]

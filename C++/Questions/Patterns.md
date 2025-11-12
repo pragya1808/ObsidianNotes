@@ -1,0 +1,23 @@
+https://takeuforward.org/pattern/pattern-22-the-number-pattern/
+1) [[Square Pattern]]
+2) [[Triangular Star Pattern]]
+3) [[Number pattern 1]]
+4)  [[Number pattern 2]]
+5) [[Mirror number pattern]]
+6) [[Triangle Number Pattern]]
+7) [[Inverted Number Pattern]]
+8) [[Star Pattern]]
+9) [[Inverted Pyramid]]
+10) [[Star Diamond]]
+11) [[Rotated Triangle]]
+12) [[Binary Number Triangle]]
+13) [[Pyramid Number Pattern]]
+14) [[Reverse number pattern]]
+15) [[Alpha pattern]]
+16) [[Character Pattern]]
+17) [[Interesting Alphabets]]
+18) [[Triangle of Numbers]]
+19) [[Diamond of stars]]  ( IMPORTANT)
+20) [[Number Crown]]
+21) [[Number and Stars together]] (IMPORTANT)
+22) [[Ninja and the Star Pattern]]
